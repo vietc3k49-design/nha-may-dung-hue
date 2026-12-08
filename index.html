@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nhà May Dũng Huệ — Áo Dài, Đồng Phục & May Đo Thủ Công</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Scroll Progress Gradient Bar -->
+  <div class="scroll-progress" id="scroll-progress"></div>
+
+  <!-- Ambient Floating Aurora Orbs -->
+  <div class="aurora-bg" aria-hidden="true">
+    <div class="aurora-orb orb-1"></div>
+    <div class="aurora-orb orb-2"></div>
+    <div class="aurora-orb orb-3"></div>
+  </div>
+
+  <!-- Announcement Bar -->
+  <div class="announcement">
+    NHÀ MAY DŨNG HUỆ · CHUYÊN ÁO DÀI HỌC SINH, PHỤ HUYNH, ĐỒNG PHỤC ÁO LỚP &amp; MAY ĐO RIÊNG · CHỈNH SỬA VỪA VẶN MIỄN PHÍ
+  </div>
+
+  <!-- Sticky Glass Navbar -->
+  <header class="navbar">
+    <div class="nav-inner">
+      <a href="#" class="brand">DŨNG <span>HUỆ</span></a>
+      <nav class="nav-links">
+        <a href="#collection">Mẫu May</a>
+        <a href="#lookbook">Nghề May Đo</a>
+        <a href="#booking">Đặt Lịch Đo</a>
+      </nav>
+      <div class="nav-actions">
+        <div class="search-box">
+          <input type="text" id="search-input" placeholder="Tìm áo dài, đồng phục..." aria-label="Tìm sản phẩm" />
+        </div>
+        <button class="cart-trigger" id="cart-open-btn" aria-label="Mở giỏ đặt may">
+          Đơn May
+          <span class="cart-badge" id="cart-badge">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Editorial Hero -->
+  <section class="hero">
+    <div class="hero-content">
+      <p class="hero-eyebrow">NHÀ MAY DŨNG HUỆ · BESPOKE TAILORING</p>
+      <h1>Từng Đường Kim Khâu Nét<br /><em>Trọn Vẹn Dáng Áo Việt</em></h1>
+      <p class="hero-sub">
+        Chuyên may đo áo dài học sinh thanh lịch, áo dài phụ huynh sang trọng, đồng phục áo lớp thiết kế riêng và trang phục may đo chuẩn từng số đo cá nhân.
+      </p>
+      <div class="hero-cta">
+        <a href="#collection" class="btn-primary">Xem Mẫu &amp; Bảng Giá</a>
+        <a href="#booking" class="btn-ghost">Đặt Lịch Lấy Số Đo</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <img src="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?auto=format&fit=crop&w=1200&q=85" alt="Nhà May Dũng Huệ Tailoring Studio" />
+      <div class="hero-tag">NHÀ MAY DŨNG HUỆ · ĐO RIÊNG — CẮT RIÊNG — CHUẨN PHOM</div>
+    </div>
+  </section>
+
+  <!-- Infinite Luxury Marquee -->
+  <div class="marquee-wrap" aria-hidden="true">
+    <div class="marquee-track">
+      <span>NHÀ MAY DŨNG HUỆ ✦ ÁO DÀI HỌC SINH ✦ ÁO DÀI PHỤ HUYNH ✦ ĐỒNG PHỤC &amp; ÁO LỚP ✦ MAY ĐO RIÊNG CHUẨN PHOM ✦ CHỈNH SỬA MIỄN PHÍ ✦</span>
+      <span>NHÀ MAY DŨNG HUỆ ✦ ÁO DÀI HỌC SINH ✦ ÁO DÀI PHỤ HUYNH ✦ ĐỒNG PHỤC &amp; ÁO LỚP ✦ MAY ĐO RIÊNG CHUẨN PHOM ✦ CHỈNH SỬA MIỄN PHÍ ✦</span>
+    </div>
+  </div>
+
+  <!-- Collection Section -->
+  <main id="collection" class="section">
+    <div class="section-header">
+      <div>
+        <p class="eyebrow">BỘ SƯU TẬP &amp; DỊCH VỤ MAY ĐO</p>
+        <h2>Sản Phẩm Tiêu Biểu</h2>
+      </div>
+      <div class="filter-pills" id="filter-pills">
+        <button class="pill active" data-cat="Tất Cả">Tất Cả</button>
+        <button class="pill" data-cat="Áo Dài Học Sinh">Áo Dài Học Sinh</button>
+        <button class="pill" data-cat="Áo Dài Phụ Huynh">Áo Dài Phụ Huynh</button>
+        <button class="pill" data-cat="Đồng Phục & Áo Lớp">Đồng Phục &amp; Áo Lớp</button>
+        <button class="pill" data-cat="May Đo Riêng">May Đo Riêng</button>
+      </div>
+    </div>
+
+    <div class="product-grid" id="product-grid"></div>
+  </main>
+
+  <!-- Editorial Lookbook / Craft Story -->
+  <section id="lookbook" class="lookbook">
+    <div class="lookbook-inner">
+      <div class="lookbook-text">
+        <p class="eyebrow">TINH HOA NGHỀ MAY GIA ĐÌNH</p>
+        <h2>Vừa Vặn Từng <em>Số Đo Riêng</em></h2>
+        <p>
+          Tại Nhà May Dũng Huệ, mỗi tà áo dài học sinh hay bộ đồng phục áo lớp đều được cắt dựng tỉ mỉ từ hơn 15 thông số đo, chọn chất vải thoáng mát, đường may chắc chắn và hỗ trợ chỉnh sửa miễn phí cho đến khi thật sự ưng ý.
+        </p>
+        <div class="stats-row">
+          <div><strong>15+</strong><span>Thông số may đo</span></div>
+          <div><strong>Ưu Đãi</strong><span>May theo lớp / trường</span></div>
+          <div><strong>Miễn Phí</strong><span>Chỉnh sửa vừa phom</span></div>
+        </div>
+      </div>
+      <div class="lookbook-gallery">
+        <img src="https://images.unsplash.com/photo-1556905055-8f358a7a47b2?auto=format&fit=crop&w=900&q=80" alt="Chất liệu vải tuyển chọn" />
+        <img src="https://images.unsplash.com/photo-1489987707025-afc232f7ea0f?auto=format&fit=crop&w=900&q=80" alt="Xưởng may đo Dũng Huệ" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Craftsmanship Strip -->
+  <section id="craft" class="craft-strip">
+    <div class="craft-item"><span>01</span><h3>Đo Riêng — Cắt Riêng</h3><p>Lấy số đo chuẩn xác từng vóc dáng, tôn nét duyên dáng cho học sinh và phụ huynh.</p></div>
+    <div class="craft-item"><span>02</span><h3>Đồng Phục &amp; Áo Lớp Nhanh</h3><p>Nhận thiết kế và may trọn gói cho lớp, câu lạc bộ, trường học với giá tận xưởng.</p></div>
+    <div class="craft-item"><span>03</span><h3>Vải Tuyển Chọn &amp; Bền Đẹp</h3><p>Lụa tơ tằm, voan tơ, gấm cao cấp, cotton thoáng mát — mặc đẹp suốt năm học.</p></div>
+  </section>
+
+  <!-- Bespoke Appointment Booking Section -->
+  <section id="booking" class="section booking-section">
+    <div class="booking-card">
+      <div class="booking-info">
+        <p class="eyebrow">TƯ VẤN &amp; LẤY SỐ ĐO</p>
+        <h2>Đặt Lịch May Đo<br /><em>Tại Nhà May Dũng Huệ</em></h2>
+        <p>Để lại thông tin để cô chú Dũng Huệ tư vấn chọn vải, báo giá ưu đãi cho đơn áo dài hoặc đồng phục áo lớp số lượng lớn.</p>
+      </div>
+      <form class="booking-form" id="booking-form">
+        <input type="text" id="bk-name" placeholder="Họ và tên (Học sinh / Phụ huynh / Lớp trưởng)" required />
+        <input type="tel" id="bk-phone" placeholder="Số điện thoại / Zalo liên hệ" required />
+        <select id="bk-service">
+          <option value="Áo Dài Học Sinh">May đo Áo Dài Học Sinh</option>
+          <option value="Áo Dài Phụ Huynh">May đo Áo Dài Phụ Huynh / Sự Kiện</option>
+          <option value="Đồng Phục & Áo Lớp">Đặt Đồng Phục / Áo Lớp (Số lượng lớn)</option>
+          <option value="May Đo Riêng">May Đo Quần Áo Riêng (Vest, Quần Âu, Đầm...)</option>
+        </select>
+        <textarea id="bk-note" rows="3" placeholder="Ghi chú thêm (số lượng, chiều cao/cân nặng hoặc ngày cần lấy áo)..."></textarea>
+        <button type="submit" class="btn-primary full-width">Gửi Yêu Cầu Tư Vấn &amp; Đặt Lịch</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div>
+        <div class="brand">DŨNG <span>HUỆ</span></div>
+        <p class="footer-note">Nhà May Dũng Huệ · Chuyên Áo Dài Học Sinh, Phụ Huynh, Đồng Phục Áo Lớp &amp; May Đo Riêng</p>
+      </div>
+      <p class="footer-copy">© 2026 Nhà May Dũng Huệ · Thiết kế cùng NVIDIA NIM AI Office</p>
+    </div>
+  </footer>
+
+  <!-- Slide-over Cart Drawer -->
+  <div class="drawer-backdrop" id="cart-backdrop"></div>
+  <aside class="cart-drawer" id="cart-drawer" aria-hidden="true">
+    <div class="drawer-header">
+      <h3>Danh Sách Đặt May</h3>
+      <button class="icon-btn" id="cart-close-btn" aria-label="Đóng">✕</button>
+    </div>
+    <div class="drawer-body" id="cart-items"></div>
+    <div class="drawer-footer">
+      <div class="summary-row">
+        <span>Tạm tính</span>
+        <strong id="cart-total">0₫</strong>
+      </div>
+      <button class="btn-primary full-width" id="checkout-btn">Xác Nhận Đặt May</button>
+    </div>
+  </aside>
+
+  <!-- Confirmation Modal -->
+  <div class="modal-backdrop" id="checkout-modal">
+    <div class="modal-card">
+      <div class="modal-check">✓</div>
+      <h3 id="modal-title">Gửi Yêu Cầu Thành Công!</h3>
+      <p id="checkout-summary">Cảm ơn bạn đã tin chọn Nhà May Dũng Huệ. Tiệm sẽ liên hệ tư vấn chọn vải và lịch đo sớm nhất.</p>
+      <button class="btn-primary" id="modal-close-btn">Đóng</button>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
